@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ayush Gupta — student and aspiring software developer portfolio."><title>Skills | Ayush Gupta</title><link rel="stylesheet" href="style.css"></head>
+<body><header>
+  <div class="logo">MyPortfolio.</div>
+  <nav>
+    <a href="index.html" >Home</a><a href="about.html" >About</a>
+    <a href="skills.html" class="active">Skills</a><a href="projects.html" >Projects</a>
+    <a href="contact.html" >Contact</a>
+  </nav>
+</header><main class="container"><h1 class="page-title">My Skills</h1><p>A growing set of programming and web development skills.</p>
+<h2 class="reveal" style="margin-top:30px">Technical Skills</h2><div class="card-container">
+<div class="card reveal"><h3>Java</h3><p>Object-oriented programming and core programming concepts.</p></div>
+<div class="card reveal"><h3>Python</h3><p>Programming fundamentals and exploring data-oriented applications.</p></div>
+<div class="card reveal"><h3>HTML</h3><p>Structuring web pages with semantic markup.</p></div>
+<div class="card reveal"><h3>CSS</h3><p>Styling web pages, layouts and responsive interfaces.</p></div>
+<div class="card reveal"><h3>JavaScript</h3><p>Learning interactive behaviour and dynamic web experiences.</p></div></div>
+<h2 class="reveal" style="margin-top:40px">Tools &amp; Areas I Am Exploring</h2><div class="card reveal"><span class="skill-tag">Frontend Development</span><span class="skill-tag">Machine Learning</span><span class="skill-tag">Problem Solving</span><span class="skill-tag">Responsive Design</span><span class="skill-tag">Team Collaboration</span></div>
+</main><footer><p>© 2026 Ayush Gupta | All Rights Reserved</p></footer><script>
+// Subtle scroll reveal; content remains visible when reduced motion is preferred.
+document.addEventListener('DOMContentLoaded', () => {
+  const items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    items.forEach(item => item.classList.add('visible')); return;
+  }
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+  }), {threshold: 0.12});
+  items.forEach(item => observer.observe(item));
+});
+</script></body></html>
