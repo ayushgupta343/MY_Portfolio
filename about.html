@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ayush Gupta — student and aspiring software developer portfolio."><title>About | Ayush Gupta</title><link rel="stylesheet" href="style.css"></head>
+<body><header>
+  <div class="logo">MyPortfolio.</div>
+  <nav>
+    <a href="index.html" >Home</a><a href="about.html" class="active">About</a>
+    <a href="skills.html" >Skills</a><a href="projects.html" >Projects</a>
+    <a href="contact.html" >Contact</a>
+  </nav>
+</header><main class="container">
+<h1 class="page-title">About Me</h1><section class="reveal"><h2>Ayush <span style="color:var(--accent)">Gupta</span></h2>
+<p>I am a student at KLH and an aspiring software developer. I am building my foundation in programming and web development while exploring how technology can be used to solve practical problems.</p>
+<p style="margin-top:14px">I am currently pursuing B.Tech in Computer Science &amp; Engineering (CSE), 1st Year, at KLH. My interests include Java, Python, frontend web development, machine learning and developing useful software projects. I value continuous learning, teamwork and turning ideas into working solutions.</p></section>
+<h2 class="reveal" style="margin-top:35px">Areas of Interest</h2><div class="card-container">
+<div class="card reveal"><h3>Programming</h3><p>Practising problem-solving and strengthening my foundation in Java and Python.</p></div>
+<div class="card reveal"><h3>Web Development</h3><p>Creating websites and learning how HTML, CSS and JavaScript work together.</p></div>
+<div class="card reveal"><h3>Machine Learning</h3><p>Exploring data-driven approaches and machine learning project workflows.</p></div>
+<div class="card reveal"><h3>Innovation</h3><p>Developing project ideas and applying technology to practical challenges.</p></div></div>
+<h2 class="reveal" style="margin-top:35px;text-align:center">My <span style="color:var(--accent)">Learning</span> Philosophy</h2>
+<p class="reveal">I believe the best way to learn technology is by combining concepts with hands-on practice. I aim to keep improving my skills, learn from feedback and build projects that demonstrate what I have learned.</p>
+</main><footer><p>© 2026 Ayush Gupta | All Rights Reserved</p></footer><script>
+// Subtle scroll reveal; content remains visible when reduced motion is preferred.
+document.addEventListener('DOMContentLoaded', () => {
+  const items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    items.forEach(item => item.classList.add('visible')); return;
+  }
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+  }), {threshold: 0.12});
+  items.forEach(item => observer.observe(item));
+});
+</script></body></html>
