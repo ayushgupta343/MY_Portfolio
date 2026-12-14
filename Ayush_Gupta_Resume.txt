@@ -1,0 +1,26 @@
+AYUSH GUPTA
+Student & Aspiring Software Developer
+College: KLH
+
+PROFILE
+Student interested in programming, software development and technology, with an interest in building practical projects and solving problems.
+
+TECHNICAL SKILLS
+Java | HTML | CSS | JavaScript | Python
+
+PROJECTS
+1. AccrediCheck — Education-focused web platform concept for organizing information about educational institutions.
+   Website: https://accredicheck.onrender.com
+2. ASTRAQUANT X-2026 — Machine-learning-based trading project focused on Bank NIFTY and a data-driven analysis pipeline.
+   Website: https://astraquant-x-2026.onrender.com/
+
+EDUCATION
+B.Tech in Computer Science & Engineering (CSE) — 1st Year
+KLH
+
+CONTACT
+Email: ayush.myr08@gmail.com
+LinkedIn: https://www.linkedin.com/in/ayush-gupta-bb8781365/
+GitHub: https://github.com/ayushgupta343
+
+Note: This is an initial resume draft. Add your graduation year, dates, achievements and experience before using it for applications.
