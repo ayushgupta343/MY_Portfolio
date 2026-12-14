@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ayush Gupta — student and aspiring software developer portfolio."><title>Projects | Ayush Gupta</title><link rel="stylesheet" href="style.css"></head>
+<body><header>
+  <div class="logo">MyPortfolio.</div>
+  <nav>
+    <a href="index.html" >Home</a><a href="about.html" >About</a>
+    <a href="skills.html" >Skills</a><a href="projects.html" class="active">Projects</a>
+    <a href="contact.html" >Contact</a>
+  </nav>
+</header><main class="container"><h1 class="page-title">My Projects</h1><p>Selected projects and ideas I have worked on or am developing.</p>
+<div class="card-container">
+<div class="card reveal"><h3>AccrediCheck</h3><p>An education-focused web platform concept intended to organize information about educational institutions and make institutional details easier to access.</p><p><strong>Focus:</strong> Education technology and web development.</p><a href="https://accredicheck.onrender.com" target="_blank" rel="noopener noreferrer">Visit Project →</a></div>
+<div class="card reveal"><h3>ASTRAQUANT X-2026</h3><p>A machine-learning-based trading project focused on Bank NIFTY and the development of a data-driven analysis pipeline.</p><p><strong>Focus:</strong> Machine learning and financial data analysis.</p><a href="https://astraquant-x-2026.onrender.com/" target="_blank" rel="noopener noreferrer">Visit Project →</a></div>
+</div><p style="margin-top:22px;color:var(--muted);font-size:14px">Project cards can be expanded with screenshots, your exact role, technologies used and source-code links.</p></main><footer><p>© 2026 Ayush Gupta | All Rights Reserved</p></footer><script>
+// Subtle scroll reveal; content remains visible when reduced motion is preferred.
+document.addEventListener('DOMContentLoaded', () => {
+  const items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    items.forEach(item => item.classList.add('visible')); return;
+  }
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+  }), {threshold: 0.12});
+  items.forEach(item => observer.observe(item));
+});
+</script></body></html>
