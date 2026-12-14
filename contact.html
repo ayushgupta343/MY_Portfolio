@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ayush Gupta — student and aspiring software developer portfolio."><title>Contact | Ayush Gupta</title><link rel="stylesheet" href="style.css"></head>
+<body><header>
+  <div class="logo">MyPortfolio.</div>
+  <nav>
+    <a href="index.html" >Home</a><a href="about.html" >About</a>
+    <a href="skills.html" >Skills</a><a href="projects.html" >Projects</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+</header><main class="container"><h1 class="page-title">Get In Touch</h1>
+<p>I am open to connecting with fellow students, developers and people interested in technology, learning and project collaboration.</p>
+<div class="card-container">
+<div class="card reveal"><h3>Email</h3><p><a href="mailto:ayush.myr08@gmail.com">ayush.myr08@gmail.com</a></p></div>
+<div class="card reveal"><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/ayush-gupta-bb8781365/" target="_blank" rel="noopener noreferrer">View my LinkedIn profile</a></p></div>
+<div class="card reveal"><h3>GitHub</h3><p><a href="https://github.com/ayushgupta343" target="_blank" rel="noopener noreferrer">View my GitHub profile</a></p></div>
+<div class="card reveal"><h3>Education</h3><p>B.Tech in Computer Science &amp; Engineering (CSE) — 1st Year, KLH</p></div></div>
+<h2 style="margin-top:40px">Send Me a Message</h2>
+<div class="card contact-form reveal"><form id="contactForm">
+<input type="text" name="name" placeholder="Your Name" autocomplete="name" required>
+<input type="email" name="email" placeholder="Your Email" autocomplete="email" required>
+<input type="text" name="subject" placeholder="Subject">
+<textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+<button type="submit" class="btn">Prepare Message</button>
+<p class="form-note">This form opens your default email app with your message addressed to me. It does not send messages through a server.</p>
+</form></div></main>
+<script>
+document.getElementById('contactForm').addEventListener('submit', function(event){
+ event.preventDefault();
+ const recipient = 'ayush.myr08@gmail.com';
+ const data = new FormData(this); const subject = encodeURIComponent(data.get('subject') || 'Portfolio enquiry');
+ const body = encodeURIComponent('Name: '+data.get('name')+'\nEmail: '+data.get('email')+'\n\n'+data.get('message'));
+ window.location.href = 'mailto:'+recipient+'?subject='+subject+'&body='+body;
+});
+</script><footer><p>© 2026 Ayush Gupta | All Rights Reserved</p></footer><script>
+// Subtle scroll reveal; content remains visible when reduced motion is preferred.
+document.addEventListener('DOMContentLoaded', () => {
+  const items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    items.forEach(item => item.classList.add('visible')); return;
+  }
+  const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('visible'); observer.unobserve(entry.target); }
+  }), {threshold: 0.12});
+  items.forEach(item => observer.observe(item));
+});
+</script></body></html>
